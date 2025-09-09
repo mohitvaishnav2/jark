@@ -1,0 +1,189 @@
+[
+    {
+        "customer": "Anuj Shukla",
+        "items": [
+            "3 Cold Coffee"
+        ],
+        "timestamp": "2025-07-31 21:05:24.195551"
+    },
+    {
+        "customer": "Anuj Shukla",
+        "items": [
+            "2 Fruit Juice"
+        ],
+        "timestamp": "2025-08-01 00:27:41.131761"
+    },
+    {
+        "customer": "Anuj Shukla",
+        "items": [
+            "1 Chicken Wrap",
+            "1 Cold Coffee",
+            "1 Fruit Juice",
+            "2 Strawberry Cheesecake",
+            "3 Soft Serve Cone "
+        ],
+        "timestamp": "2025-08-01 00:39:16.007715"
+    },
+    {
+        "customer": "Anuj Shukla",
+        "items": [
+            "2 Veg Burger",
+            "3 Chicken Wrap",
+            "1 Chicken Wrap"
+        ],
+        "timestamp": "2025-08-01 01:02:36.073317"
+    },
+    {
+        "customer": "Anuj Shukla",
+        "items": [
+            "2 Chicken Wrap",
+            "1 Hot Coffee"
+        ],
+        "timestamp": "2025-08-01 01:15:57.082712"
+    },
+    {
+        "customer": "Anuj Shukla",
+        "items": [
+            "3 Chicken Wrap",
+            "2 Brownie"
+        ],
+        "timestamp": "2025-08-06 12:28:52.647362"
+    },
+    {
+        "customer": "Anuj Shukla",
+        "items": [
+            "2 Veg Burger",
+            "3 Chicken Wrap",
+            "1 Cold Coffee",
+            "3 Hot Coffee"
+        ],
+        "timestamp": "2025-08-06 12:34:03.889367"
+    },
+    {
+        "customer": "Anuj Shukla",
+        "items": [
+            "3 Veg Burger",
+            "2 Chicken Wrap",
+            "4 Veg Wrap",
+            "1 Cold Coffee",
+            "1 Hot Coffee"
+        ],
+        "timestamp": "2025-08-06 12:55:05.050441"
+    },
+    {
+        "customer": "Anuj Shukla",
+        "items": [
+            "2 Chicken Burger",
+            "2 Spicy Chicken Burger",
+            "1 Paneer Tikka Wrap",
+            "4 French Fries"
+        ],
+        "timestamp": "2025-08-06 13:11:09.807796"
+    },
+    {
+        "customer": "Anuj Shukla",
+        "items": [
+            "3 Spicy Chicken Burger",
+            "2 Spicy Chicken Wrap",
+            "6 French Fries"
+        ],
+        "timestamp": "2025-08-06 13:25:12.548571"
+    },
+    {
+        "customer": "Anuj Shukla",
+        "items": [
+            "1 Spicy Chicken Wrap",
+            "3 Spicy Chicken Burger",
+            "1 Chicken Burger"
+        ],
+        "timestamp": "2025-08-06 13:28:59.917005"
+    },
+    {
+        "customer": "Anuj Shukla",
+        "items": [
+            "2 Chicken Burger",
+            "1 Paneer Tikka Wrap",
+            "2 Chicken Burger",
+            "1 Hot Coffee"
+        ],
+        "timestamp": "2025-08-06 13:39:06.014087"
+    },
+    {
+        "customer": "Anuj Shukla",
+        "items": [
+            "2 Classic Veg Burger",
+            "1 Chicken Wrap",
+            "1 Chicken Burger",
+            "1 Chicken Wrap"
+        ],
+        "timestamp": "2025-08-06 13:48:15.009967"
+    },
+    {
+        "customer": "Anuj Shukla",
+        "items": [
+            "2 Spicy Chicken Wrap",
+            "1 Spicy Chicken Burger",
+            "1 Peri Peri Fries",
+            "3 Banana shakes",
+            "1 Fruit Juice"
+        ],
+        "timestamp": "2025-08-06 14:38:34.355054"
+    },
+    {
+        "customer": "Anuj Shukla",
+        "items": [
+            "2 Chicken Wrap",
+            "1 Spicy Chicken Burger",
+            "1 Paneer Tikka Wrap",
+            "1 Veg Wrap",
+            "1 Banana shakes",
+            "1 Fruit Juice",
+            "1 Hot Coffee"
+        ],
+        "timestamp": "2025-08-07 13:25:24.991255"
+    },
+    {
+        "customer": "Anuj Shukla",
+        "items": [
+            "1 Hot Coffee",
+            "1 Cold Coffee",
+            "1 French Fries",
+            "1 Fruit Juice",
+            "1 Garlic Bread"
+        ],
+        "timestamp": "2025-08-07 13:29:53.815228"
+    },
+    {
+        "customer": "Anuj Shukla",
+        "items": [
+            "1 Cold Coffee"
+        ],
+        "timestamp": "2025-08-07 13:37:37.811023"
+    },
+    {
+        "customer": "Anuj Shukla",
+        "items": [
+            "1 Classic Veg Burger",
+            "1 Cheese Burst Veg Burger",
+            "1 Chicken Burger",
+            "1 Spicy Chicken Burger",
+            "1 Strawberry Cheesecake"
+        ],
+        "timestamp": "2025-08-07 13:59:04.197902"
+    },
+    {
+        "customer": "Anuj Shukla",
+        "items": [
+            "1 Chai"
+        ],
+        "timestamp": "2025-08-07 14:01:35.602290"
+    },
+    {
+        "customer": "Anuj Shukla",
+        "items": [
+            "1 French Fries",
+            "1 chocklate shakes"
+        ],
+        "timestamp": "2025-09-04 13:23:20.221412"
+    }
+]
